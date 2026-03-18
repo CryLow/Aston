@@ -1,0 +1,432 @@
+[
+  {
+    "id": 1,
+    "groupId": 101,
+    "firstName": "Dmitriy",
+    "secondName": "Ivanov",
+    "borrowedBooks": [
+      {
+        "id": 1,
+        "author": "George Orwell",
+        "title": "1984",
+        "publicationYear": 1949,
+        "pageCount": 328
+      },
+      {
+        "id": 2,
+        "author": "J.K. Rowling",
+        "title": "Harry Potter and the Philosopher's Stone",
+        "publicationYear": 1997,
+        "pageCount": 223
+      },
+      {
+        "id": 3,
+        "author": "J.R.R. Tolkien",
+        "title": "The Hobbit",
+        "publicationYear": 1937,
+        "pageCount": 310
+      },
+      {
+        "id": 4,
+        "author": "Fyodor Dostoevsky",
+        "title": "Crime and Punishment",
+        "publicationYear": 1866,
+        "pageCount": 671
+      },
+      {
+        "id": 5,
+        "author": "Leo Tolstoy",
+        "title": "War and Peace",
+        "publicationYear": 1869,
+        "pageCount": 1225
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "groupId": 101,
+    "firstName": "Anna",
+    "secondName": "Petrova",
+    "borrowedBooks": [
+      {
+        "id": 6,
+        "author": "Jane Austen",
+        "title": "Pride and Prejudice",
+        "publicationYear": 1813,
+        "pageCount": 432
+      },
+      {
+        "id": 7,
+        "author": "Mark Twain",
+        "title": "Adventures of Huckleberry Finn",
+        "publicationYear": 1884,
+        "pageCount": 366
+      },
+      {
+        "id": 8,
+        "author": "Erich Maria Remarque",
+        "title": "All Quiet on the Western Front",
+        "publicationYear": 1929,
+        "pageCount": 296
+      },
+      {
+        "id": 9,
+        "author": "F. Scott Fitzgerald",
+        "title": "The Great Gatsby",
+        "publicationYear": 1925,
+        "pageCount": 180
+      },
+      {
+        "id": 10,
+        "author": "Herman Melville",
+        "title": "Moby-Dick",
+        "publicationYear": 1851,
+        "pageCount": 635
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "groupId": 102,
+    "firstName": "Sergey",
+    "secondName": "Smirnov",
+    "borrowedBooks": [
+      {
+        "id": 11,
+        "author": "George Orwell",
+        "title": "1984",
+        "publicationYear": 1949,
+        "pageCount": 328
+      },
+      {
+        "id": 12,
+        "author": "Ray Bradbury",
+        "title": "Fahrenheit 451",
+        "publicationYear": 1953,
+        "pageCount": 249
+      },
+      {
+        "id": 13,
+        "author": "Aldous Huxley",
+        "title": "Brave New World",
+        "publicationYear": 1932,
+        "pageCount": 311
+      },
+      {
+        "id": 14,
+        "author": "Harper Lee",
+        "title": "To Kill a Mockingbird",
+        "publicationYear": 1960,
+        "pageCount": 281
+      },
+      {
+        "id": 15,
+        "author": "J.D. Salinger",
+        "title": "The Catcher in the Rye",
+        "publicationYear": 1951,
+        "pageCount": 277
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "groupId": 102,
+    "firstName": "Elena",
+    "secondName": "Sidorova",
+    "borrowedBooks": [
+      {
+        "id": 16,
+        "author": "Leo Tolstoy",
+        "title": "War and Peace",
+        "publicationYear": 1869,
+        "pageCount": 1225
+      },
+      {
+        "id": 17,
+        "author": "Jane Austen",
+        "title": "Pride and Prejudice",
+        "publicationYear": 1813,
+        "pageCount": 432
+      },
+      {
+        "id": 18,
+        "author": "Charlotte Bronte",
+        "title": "Jane Eyre",
+        "publicationYear": 1847,
+        "pageCount": 532
+      },
+      {
+        "id": 19,
+        "author": "Emily Bronte",
+        "title": "Wuthering Heights",
+        "publicationYear": 1847,
+        "pageCount": 416
+      },
+      {
+        "id": 20,
+        "author": "Gustave Flaubert",
+        "title": "Madame Bovary",
+        "publicationYear": 1856,
+        "pageCount": 378
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "groupId": 103,
+    "firstName": "Ivan",
+    "secondName": "Kuznetsov",
+    "borrowedBooks": [
+      {
+        "id": 21,
+        "author": "Fyodor Dostoevsky",
+        "title": "Crime and Punishment",
+        "publicationYear": 1866,
+        "pageCount": 671
+      },
+      {
+        "id": 22,
+        "author": "Franz Kafka",
+        "title": "The Trial",
+        "publicationYear": 1925,
+        "pageCount": 255
+      },
+      {
+        "id": 23,
+        "author": "Albert Camus",
+        "title": "The Stranger",
+        "publicationYear": 1942,
+        "pageCount": 123
+      },
+      {
+        "id": 24,
+        "author": "Ernest Hemingway",
+        "title": "The Old Man and the Sea",
+        "publicationYear": 1952,
+        "pageCount": 127
+      },
+      {
+        "id": 25,
+        "author": "Jack London",
+        "title": "Martin Eden",
+        "publicationYear": 1909,
+        "pageCount": 352
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "groupId": 103,
+    "firstName": "Maria",
+    "secondName": "Volkova",
+    "borrowedBooks": [
+      {
+        "id": 26,
+        "author": "J.K. Rowling",
+        "title": "Harry Potter and the Philosopher's Stone",
+        "publicationYear": 1997,
+        "pageCount": 223
+      },
+      {
+        "id": 27,
+        "author": "J.R.R. Tolkien",
+        "title": "The Hobbit",
+        "publicationYear": 1937,
+        "pageCount": 310
+      },
+      {
+        "id": 28,
+        "author": "C.S. Lewis",
+        "title": "The Lion, the Witch and the Wardrobe",
+        "publicationYear": 1950,
+        "pageCount": 208
+      },
+      {
+        "id": 29,
+        "author": "Antoine de Saint-Exupery",
+        "title": "The Little Prince",
+        "publicationYear": 1943,
+        "pageCount": 96
+      },
+      {
+        "id": 30,
+        "author": "Lewis Carroll",
+        "title": "Alice's Adventures in Wonderland",
+        "publicationYear": 1865,
+        "pageCount": 192
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "groupId": 104,
+    "firstName": "Pavel",
+    "secondName": "Morozov",
+    "borrowedBooks": [
+      {
+        "id": 31,
+        "author": "Mark Twain",
+        "title": "Adventures of Huckleberry Finn",
+        "publicationYear": 1884,
+        "pageCount": 366
+      },
+      {
+        "id": 32,
+        "author": "Herman Melville",
+        "title": "Moby-Dick",
+        "publicationYear": 1851,
+        "pageCount": 635
+      },
+      {
+        "id": 33,
+        "author": "Daniel Defoe",
+        "title": "Robinson Crusoe",
+        "publicationYear": 1719,
+        "pageCount": 320
+      },
+      {
+        "id": 34,
+        "author": "Robert Louis Stevenson",
+        "title": "Treasure Island",
+        "publicationYear": 1883,
+        "pageCount": 240
+      },
+      {
+        "id": 35,
+        "author": "Jules Verne",
+        "title": "Twenty Thousand Leagues Under the Sea",
+        "publicationYear": 1870,
+        "pageCount": 426
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "groupId": 104,
+    "firstName": "Olga",
+    "secondName": "Fedorova",
+    "borrowedBooks": [
+      {
+        "id": 36,
+        "author": "F. Scott Fitzgerald",
+        "title": "The Great Gatsby",
+        "publicationYear": 1925,
+        "pageCount": 180
+      },
+      {
+        "id": 37,
+        "author": "Erich Maria Remarque",
+        "title": "All Quiet on the Western Front",
+        "publicationYear": 1929,
+        "pageCount": 296
+      },
+      {
+        "id": 38,
+        "author": "Oscar Wilde",
+        "title": "The Picture of Dorian Gray",
+        "publicationYear": 1890,
+        "pageCount": 254
+      },
+      {
+        "id": 39,
+        "author": "Bram Stoker",
+        "title": "Dracula",
+        "publicationYear": 1897,
+        "pageCount": 418
+      },
+      {
+        "id": 40,
+        "author": "Mary Shelley",
+        "title": "Frankenstein",
+        "publicationYear": 1818,
+        "pageCount": 280
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "groupId": 105,
+    "firstName": "Nikita",
+    "secondName": "Lebedev",
+    "borrowedBooks": [
+      {
+        "id": 41,
+        "author": "Ray Bradbury",
+        "title": "Fahrenheit 451",
+        "publicationYear": 1953,
+        "pageCount": 249
+      },
+      {
+        "id": 42,
+        "author": "Isaac Asimov",
+        "title": "Foundation",
+        "publicationYear": 1951,
+        "pageCount": 255
+      },
+      {
+        "id": 43,
+        "author": "Arthur C. Clarke",
+        "title": "2001: A Space Odyssey",
+        "publicationYear": 1968,
+        "pageCount": 297
+      },
+      {
+        "id": 44,
+        "author": "Frank Herbert",
+        "title": "Dune",
+        "publicationYear": 1965,
+        "pageCount": 412
+      },
+      {
+        "id": 45,
+        "author": "George Orwell",
+        "title": "1984",
+        "publicationYear": 1949,
+        "pageCount": 328
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "groupId": 105,
+    "firstName": "Svetlana",
+    "secondName": "Orlova",
+    "borrowedBooks": [
+      {
+        "id": 46,
+        "author": "Harper Lee",
+        "title": "To Kill a Mockingbird",
+        "publicationYear": 1960,
+        "pageCount": 281
+      },
+      {
+        "id": 47,
+        "author": "J.D. Salinger",
+        "title": "The Catcher in the Rye",
+        "publicationYear": 1951,
+        "pageCount": 277
+      },
+      {
+        "id": 48,
+        "author": "Charlotte Bronte",
+        "title": "Jane Eyre",
+        "publicationYear": 1847,
+        "pageCount": 532
+      },
+      {
+        "id": 49,
+        "author": "Antoine de Saint-Exupery",
+        "title": "The Little Prince",
+        "publicationYear": 1943,
+        "pageCount": 96
+      },
+      {
+        "id": 50,
+        "author": "Jack London",
+        "title": "Martin Eden",
+        "publicationYear": 1909,
+        "pageCount": 352
+      }
+    ]
+  }
+]
