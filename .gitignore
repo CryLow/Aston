@@ -1,5 +1,6 @@
 second/target/
-third/target
+third/target/
+fourth/target/
 !.mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
